@@ -1,0 +1,106 @@
+body {
+      margin: 0;
+      padding: 0 40px;
+      font-family: Arial,;
+      color: black;
+      background-color: white;
+
+    }
+
+    .heading{
+      text-align: center;
+      font-size: 40px 20px;
+      color: rgb(255, 0, 0);
+      background-color: white;
+    }
+
+    h1 {
+      font-size: 25px;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .designation {
+      font-size: 16px;
+      margin-bottom: 20px;
+      font-weight: 500;
+      color: brown;
+      background-color: white;
+    }
+
+    .location {
+      font-size: 16px;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .contact {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 200px;
+      font-size: 16px;
+      flex-wrap: wrap;
+      color: blue;
+    }
+
+    .email a {
+      color: blue;
+      text-decoration: underline;
+    }
+    .object {
+      color: black;
+      font-size: 20px;
+      margin: 0;
+      
+      
+    }
+    .section-title{
+      color: black;
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      justify-content: space-between;
+      margin-left: 0;
+      border-left: 4px;
+      margin-top: 20px;
+      
+    }
+    
+     .company{
+       color: blue;
+       font-size: 20px;
+       font-weight: bold;
+      
+     }
+
+     .job-header{
+      display: flex;
+      justify-content:space-between;
+      align-items: center;
+      font-weight: bold;
+      margin-top: 20px;
+     }
+
+     .job-title{
+     color: blueviolet;
+     font-size: 15px;
+     font-weight: bolder;
+
+}
+    .certification-title{
+        color: black;
+     font-size: 20px;
+     font-weight: bold;
+}
+      .declaration-text{
+        color: black;
+     font-size: 20px;
+     font-weight: bold;
+     }
+
+
+     /*https://m.media-amazon.com/images/G/31/gno/sprites/nav-sprite-global-1x-reorg-privacy._CB546381437_.png*/
+     {
+      
+     }
